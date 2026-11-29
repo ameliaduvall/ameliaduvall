@@ -1,6 +1,22 @@
+# Hi, I'm Amelia 👋
 
+I'm a quantitative ecologist and decision scientist. I build Bayesian models that turn
+messy monitoring data into guidance for conservation and management.
 
-<!--
-**ameliaduvall/ameliaduvall** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile. --!>
+**What I work on**
+- Population and demographic models: integrated population models, mark-recapture,
+  N-mixture, and occupancy models (NIMBLE/JAGS)
+- Movement and spatial analysis: hidden Markov models, GPS and Motus telemetry,
+  marine spatial planning
+- Passive acoustic monitoring and machine learning (BirdNET transfer learning)
+- Decision science: structured decision making and value of information
 
-I am a quantitative ecologist specializing in the development of statistical models for large and complex ecological datasets to inform wildlife conservation. My research primarily focuses on seabirds, one of the most threatened groups of vertebrates in the world. Geographically, my work spans island ecosystems across the Pacific, including the California Channel Islands, French Polynesia, and southern Japan.
+**Systems:** seabirds across the Pacific (California Channel Islands, French Polynesia,
+Japan), California Brown Pelicans, and bats in the North Cascades.
+
+**Tools:** R, NIMBLE/JAGS, Python, Git, RMarkdown, ArcGIS/QGIS, Google Earth Engine
+
+Postdoc at the University of Washington (School of Aquatic and Fishery Sciences &
+eScience Institute)
+
+🌐 [ameliaduvall.com](https://ameliaduvall.com) · ✉️ ameliaduvall@gmail.com
