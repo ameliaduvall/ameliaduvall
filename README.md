@@ -14,10 +14,10 @@ conservation and management.
 - Machine learning for bioacoustics: BirdNET transfer learning
 - Decision science: structured decision making and value of information
 
-**Data I work with:** animal tracking (GPS and Motus), acoustic recordings and camera traps,
-long-term colony, nest, and survey counts, banding and band-recovery records,
-stable isotopes, and oceanographic data, from seabirds across the Pacific
-(Mexico to Washington, French Polynesia, Japan) to bats in the North Cascades.
+**Data I work with:** animal tracking (GPS and Motus); acoustic recordings and camera traps;
+long-term colony, nest, and survey counts; banding and band-recovery records;
+stable isotopes; and oceanographic, land cover, and climate data, from seabirds across
+the Pacific (Mexico to Washington, French Polynesia, Japan) to bats in the North Cascades.
 
 **Tools:** R, NIMBLE/JAGS, momentuHMM, Python, Git/GitHub, RMarkdown, ArcGIS/QGIS,
 Google Earth Engine
